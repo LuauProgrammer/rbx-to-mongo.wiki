@@ -20,5 +20,3 @@ local Module = require(8772252865)
 ```
 
 Let's move onto the next section now.
-
-**IMPORTANT: YOU NEED A SMALL AMOUNT OF KNOWLEDGE WITH MONGODB & LUAU TO USE THIS PROPERLY**
