@@ -13,6 +13,12 @@ Make sure you also copy the URL endpoint, as we will need it.
 
 ![image](https://user-images.githubusercontent.com/80683639/153791469-c221da46-4be7-40a2-b925-3d90178650b2.png)
 
-Okay! You’ve successfully prepared all your materials. Good job!
+Okay! You’ve successfully prepared all your materials. Good job! Now let's require the module from the web.
+
+```lua
+local Module = require(8772252865)
+```
+
+Let's move onto the next section now.
 
 **IMPORTANT: YOU NEED A SMALL AMOUNT OF KNOWLEDGE WITH MONGODB & LUAU TO USE THIS PROPERLY**
