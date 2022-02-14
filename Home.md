@@ -4,6 +4,6 @@
 
 Welcome to the official wiki for the rbx-to-mongo ROBLOX module. Here you can find documentation for all the functions in the package. <br /><br />
 
-## Disclaimer
+# Disclaimer
 
 **IMPORTANT: YOU NEED A SMALL AMOUNT OF KNOWLEDGE WITH MONGODB TO USE THIS PROPERLY**
