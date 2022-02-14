@@ -13,6 +13,8 @@ Next, lets select our data sources that we want to be accessible. After that, cr
 
 Make sure you also copy the URL endpoint, as we will need it.
 
+![image](https://user-images.githubusercontent.com/80683639/153791469-c221da46-4be7-40a2-b925-3d90178650b2.png)
+
 Okay! You’ve successfully prepared all your materials. Good job!
 
 **IMPORTANT: YOU NEED A SMALL AMOUNT OF KNOWLEDGE WITH MONGODB & LUAU TO USE THIS PROPERLY**
